@@ -54,7 +54,7 @@ const Contact = () =>{
                         type="text" 
                         className="input w-full" 
                         placeholder="Name" 
-                        
+                        name="name"
                         />
 
                       <label className="label">Email</label>
@@ -62,18 +62,21 @@ const Contact = () =>{
                         type="email" 
                         className="input w-full" 
                         placeholder="Email" 
+                        name="email"
                         />
                       <label className="label">Subject</label>
                       <input 
                         type="text" 
                         className="input w-full" 
                         placeholder="Subject" 
+                        name="subject"
                         />
                       <label className="label">Message</label>
                       <input 
                         type="text" 
                         className="input w-full" 
                         placeholder="Message" 
+                        name="message"
                         />
 
                       <input type="hidden" name="form-name" value="contact" />
